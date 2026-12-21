@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高傲的凌华仙君_凌华仙君角色解析与人物志_凌华仙君热门同人推荐</title>
+<meta name="description" content="高傲的凌华仙君官方专题：凌华仙君角色设定、故事线与同人作品推荐，图文解析仙君气质与修行历程，收录热门人气作品。">
+<meta name="keywords" content="高傲的凌华仙君,凌华仙君,角色解析,同人作品,人物志">
+<meta property="og:title" content="高傲的凌华仙君_凌华仙君角色解析与人物志">
+<meta property="og:description" content="围绕高傲的凌华仙君展开角色解析、作品推荐与同人甄选，呈现仙君气度与故事脉络。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b4fa8;
+  --brand-2:#6c7fd6;
+  --brand-soft:#e8ecfb;
+  --accent:#c9a227;
+  --ink:#1e2233;
+  --ink-2:#4a5069;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(40,52,110,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:#1f2d76;text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--brand-2);color:#fff;}
+h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em;}
+h2{font-size:1.6rem;letter-spacing:.02em;}
+h3{font-size:1.16rem;}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem);}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:inline-block;position:relative;
+}
+.logo .mark::after{
+  content:"";position:absolute;inset:7px;border:2px solid #fff;border-radius:4px;transform:rotate(45deg);
+}
+.nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-2);font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:9px;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:#2f4192;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 12%,rgba(108,127,214,.28),transparent 42%),
+    radial-gradient(circle at 8% 88%,rgba(201,162,39,.18),transparent 40%),
+    linear-gradient(160deg,#232c56,#3b4fa8 58%,#5968bd);
+  color:#f2f4ff;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(transparent 96%,rgba(255,255,255,.06) 96%);
+  background-size:100% 26px;opacity:.6;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:2;}
+.hero h1{color:#fff;font-size:clamp(1.85rem,4.4vw,3rem);margin-bottom:.5em;letter-spacing:.02em;}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dfe4ff;max-width:56ch;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:#ffdc7a;border:1px solid rgba(255,220,122,.5);border-radius:99px;
+  padding:.25rem .85rem;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:0;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a2200;}
+.btn-primary:hover{background:#e0b838;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2);text-decoration:none;color:#2a2200;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 18px 40px rgba(10,16,50,.45);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin-top:-2.2rem;position:relative;z-index:5;
+}
+.stat{background:#fff;padding:1.15rem 1rem;text-align:center;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--ink-2);}
+
+/* Section 通用 */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.sec-head{max-width:74ch;margin-bottom:1.8rem;}
+.sec-head p{color:var(--ink-2);}
+.tagline{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--brand-2);box-shadow:0 14px 30px rgba(40,52,110,.14);}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.icon-badge{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.8rem;font-size:.95rem;
+}
+.card h3{margin-bottom:.5rem;}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0;}
+
+/* 人物志 */
+.profile{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start;}
+.profile-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.profile-img img{aspect-ratio:3/4;object-fit:cover;}
+.facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.55rem;}
+.facts li{
+  display:flex;gap:.7rem;font-size:.94rem;border-bottom:1px dashed var(--line);padding-bottom:.55rem;
+}
+.facts li strong{color:var(--brand);min-width:5.2rem;flex:0 0 auto;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:99px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.92rem;
+  min-width:180px;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.empty-tip{color:var(--ink-2);font-size:.92rem;padding:.8rem 0;}
+
+.work-card{display:flex;flex-direction:column;gap:.7rem;overflow:hidden;padding:0;}
+.work-card figure{margin:0;overflow:hidden;position:relative;}
+.work-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease;}
+.work-card:hover img{transform:scale(1.05);}
+.work-body{padding:0 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;}
+.work-tag{
+  align-self:flex-start;font-size:.75rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);background:var(--brand-soft);padding:.16rem .6rem;border-radius:6px;
+}
+.work-body h3{font-size:1.05rem;margin:0;}
+.work-body p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.work-actions{display:flex;gap:.9rem;align-items:center;font-size:.86rem;margin-top:.3rem;}
+.icon-btn{
+  background:transparent;border:1px solid var(--line);border-radius:9px;padding:.28rem .62rem;
+  cursor:pointer;font-size:.85rem;color:var(--ink-2);font-family:inherit;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#ffe9ee;border-color:#ffb3c4;color:#c2365a;}
+.icon-btn.saved{background:#eef5ff;border-color:#9dc0f5;color:#2b5fae;}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand-2),var(--brand-soft));}
+.timeline li{position:relative;padding-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.05rem;}
+.timeline time{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em;}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin-top:.3rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s ease;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-2);}
+
+/* 引用 */
+.quote{
+  background:linear-gradient(135deg,#eff2fd,#e5eafa);
+  border-left:5px solid var(--brand);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;margin:1.6rem 0;
+}
+.quote p{font-size:1.05rem;color:#23306a;margin:0;font-style:italic;}
+
+/* 投稿/分享 */
+.cta-band{
+  background:linear-gradient(120deg,#252e59,#3b4fa8);
+  color:#eef1ff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#cfd6ff;margin:0;}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.45);}
+
+/* 页脚 */
+footer{background:#1b2140;color:#c2c8e6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer a{color:#aab3df;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8c95c0;text-align:center;}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1e2233;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,22,40,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap;}
+.btn-outline{background:#fff;color:var(--brand);border:1px solid var(--brand-2);}
+.btn-outline:hover{background:var(--brand-soft);text-decoration:none;}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;
+  font-size:.93rem;color:var(--ink);
+}
+.modal label{display:block;font-size:.88rem;font-weight:700;margin:.9rem 0 .35rem;color:var(--ink);}
+
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:100;
+  box-shadow:0 8px 20px rgba(59,79,168,.4);opacity:0;pointer-events:none;transition:all .28s ease;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{background:#2f4192;transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:420px;}
+  .grid3{grid-template-columns:repeat(2,1fr);}
+  .profile{grid-template-columns:1fr;}
+  .profile-img{max-width:360px;}
+  .cta-band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;position:absolute;top:64px;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;gap:.2rem;box-shadow:0 12px 26px rgba(40,52,110,.12);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .7rem;width:100%;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid3,.grid2{grid-template-columns:1fr;}
+  .filter-bar{align-items:stretch;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .foot-grid{grid-template-columns:1fr;}
+  .timeline{padding-left:1.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"高傲的凌华仙君",
+  "url":"https://www.linghua-xianjun.example/",
+  "description":"围绕高傲的凌华仙君展开的角色解析、人物志与同人作品推荐专题站。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.linghua-xianjun.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"凌华仙君人物志",
+  "url":"https://www.linghua-xianjun.example/",
+  "slogan":"以傲骨写仙途",
+  "foundingDate":"2019-05-18"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>高傲的凌华仙君</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">仙君概览</a>
+      <a href="#profile">人物志</a>
+      <a href="#works">作品库</a>
+      <a href="#story">剧情脉络</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入共创</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">人物专题 · 气质解析 · 作品甄选</span>
+        <h1>高傲的凌华仙君：以孤傲之姿，走过漫长仙途</h1>
+        <p class="lead">他立于云端而不俯首，言辞寡淡却句句有重。该专题聚焦「高傲的凌华仙君」这一形象的多重面向——从出身门第、修行路数，到与旧友、对手之间的微妙张力，为读者梳理一条清晰的人物理解路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品库</a>
+          <a class="btn btn-ghost" href="#profile">查看人物设定</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="云雾缭绕的高山之上，象征傲然独立的高傲的凌华仙君之姿">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="专题数据概览">
+      <div class="stat"><b>168</b><span>收录作品</span></div>
+      <div class="stat"><b>5</b><span>人生阶段</span></div>
+      <div class="stat"><b>42</b><span>关键人物关系</span></div>
+      <div class="stat"><b>2026</b><span>年度更新</span></div>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tagline">Overview</div>
+        <h2>为什么「高傲」是理解凌华仙君的第一把钥匙</h2>
+        <p>在很多人的第一印象里，高傲的凌华仙君只是一位不肯与人多言的强者。但真正读过他故事的人会发现，他的傲并非凌驾于他人之上的轻蔑，而是一种近乎固执的自我要求：对己苛刻，对事严谨，对承诺守到最后一刻。高傲成了他的铠甲，也成了他最难卸下的负担。</p>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <div class="icon-badge">骨</div>
+          <h3>风骨：不肯将就的底线</h3>
+          <p>凌华仙君行事有清晰界线，凡与原则相悖，即便面对同门长辈亦不软语相求。他的高傲源自对自身道路的确信，这种确信让他在风雨飘摇时仍能守住位置。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">孤</div>
+          <h3>孤峭：疏离背后的克制</h3>
+          <p>他不擅解释，也无意讨好。别人眼中的冷淡，多半是他把话咽回肚中后的沉默。越是重要的人，他越不愿意让对方看到自己的犹疑，这一层克制常被误读为傲慢。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">行</div>
+          <h3>行事：以结果回应质疑</h3>
+          <p>面对非议，高傲的凌华仙君极少争辩，而是用一次次实际结果让议论落空。这种处理方式使他的形象在故事中始终保有分量，也让他成为众多同人创作者反复书写的核心。</p>
+        </article>
+      </div>
+
+      <div class="quote">
+        <p>“你若问我为何不低头，我便答你：我这一生，只向道理低过头，没向谁低过头。”</p>
+      </div>
+
+      <p>需要说明的是，高傲的凌华仙君并非一成不变的符号。他在不同篇章里展示出层次分明的性格：少年时锋芒毕露，中年后收敛为沉稳的冷淡，而在极少数私下场合，又会露出一闪而过的温度。正因如此，围绕他的讨论从未停止——有人爱他的锋锐，有人心疼他的孤独，也有人始终在等待他愿意开口的那一天。</p>
+    </div>
+  </section>
+
+  <section id="profile" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tagline">Character File</div>
+        <h2>人物志：高傲的凌华仙君设定全览</h2>
+        <p>从身份称谓到修行取向，从师承关系到性格矛盾，这一部分把凌华仙君的关键设定集中呈现，便于新读者快速建立完整认知。</p>
+      </div>
+      <div class="profile">
+        <figure class="profile-img">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="雪山之巅的冷峻景象，对应高傲的凌华仙君清冷孤高的形象">
+        </figure>
+        <div>
+          <h3>一句话概括</h3>
+          <p>高傲的凌华仙君是一位将“不低头”刻进骨子里的修士，他习惯独自承担，鲜少向外求助，却在关键时刻成为众人最能倚靠的那一根支柱。</p>
+          <h3>称谓与身份</h3>
+          <p>在故事的不同章节，他被称作凌华仙君、凌华道主，乃至更亲近的旧称。称谓随关系远近变化，唯独“高傲”这个前缀，一直伴随左右，成为他最鲜明的标签。</p>
+          <ul class="facts">
+            <li><strong>修行路数</strong><span>以清寒、锋锐见长，讲究一击定局，不喜缠斗</span></li>
+            <li><strong>性格标签</strong><span>孤傲、寡言、守诺、护短、临事极稳</span></li>
+            <li><strong>师承渊源</strong><span>出身名门，却屡次以自身判断偏离宗门旧例</span></li>
+            <li><strong>标志物</strong><span>素色长袍、冷玉发簪、随手不离身的旧剑</span></li>
+            <li><strong>关系张力</strong><span>与旧友争执最多，也最难以割舍</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid3" style="margin-top:2rem">
+        <article class="card">
+          <h3>优点：可靠到近乎刻板</h3>
+          <p>许诺之事必达，答应之事必究。他话少，但一旦开口，几乎不会再有反复。</p>
+        </article>
+        <article class="card">
+          <h3>缺点：不擅长示弱</h3>
+          <p>长期独自消化情绪，导致亲近之人无从插手，也让他错过了不少和解的时机。</p>
+        </article>
+        <article class="card">
+          <h3>转变：从锋利到沉静</h3>
+          <p>岁月并未磨去他的傲气，而是让这份傲气沉进水底，静水流深，反而更具压迫感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tagline">Works</div>
+        <h2>作品库：高傲的凌华仙君相关创作精选</h2>
+        <p>以下收录与高傲的凌华仙君相关的同人作品与专题文章。你可以按标签筛选，或在搜索框里输入关键词，实时查看匹配结果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧情">剧情解析</button>
+        <button class="chip" data-filter="人物">人物短篇</button>
+        <button class="chip" data-filter="考据">设定考据</button>
+        <button class="chip" data-filter="视觉">视觉插画</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索作品标题或标签…" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的作品，换个关键词试试看。</p>
+
+      <div class="grid3" id="workList">
+        <article class="card work-card" data-tag="剧情" data-keywords="孤峰 对峙 长夜 剑意">
+          <figure><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="夜色中的孤峰与剑影，呼应高傲的凌华仙君孤峰对峙的情节"></figure>
+          <div class="work-body">
+            <span class="work-tag">剧情解析</span>
+            <h3>孤峰对峙：那一夜他没有退</h3>
+            <p>拆解关键对峙场景的站位、台词与留白，看高傲的凌华仙君如何以沉默建立压迫感。</p>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-count="128">♥ 128</button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="人物" data-keywords="旧友 和解 沉默">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="薄雾弥漫的山林小径，对应高傲的凌华仙君与旧友重逢的画面"></figure>
+          <div class="work-body">
+            <span class="work-tag">人物短篇</span>
+            <h3>与旧友重逢的三百步</h3>
+            <p>一段克制而漫长的重逢：两人都没先开口，高傲的凌华仙君把话留在了第三百步之后。</p>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-count="96">♥ 96</button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="考据" data-keywords="师承 门规 称谓">
+          <figure><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=70" alt="层叠山峦与云海，对应高傲的凌华仙君师承考据的山门意象"></figure>
+          <div class="work-body">
+            <span class="work-tag">设定考据</span>
+            <h3>称谓考据：从“凌华”到“仙君”</h3>
+            <p>梳理称谓变化的时间线，说明“高傲”这一前缀为何在后期章节反复出现且愈加深重。</p>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-count="74">♥ 74</button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="视觉" data-keywords="长袍 冷玉 插画">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="高山云雾之上的冷色光影，对应高傲的凌华仙君插画中的清寒气质"></figure>
+          <div class="work-body">
+            <span class="work-tag">视觉插画</span>
+            <h3>素袍冷玉：一组清寒系插画</h3>
+            <p>以素色长袍与冷玉发簪为核心元素，呈现高傲的凌华仙君不怒自威的静默姿态。</p>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-count="152">♥ 152</button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="剧情" data-keywords="抉择 宗门 背离">
+          <figure><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="幽深林间透出的光束，对应高傲的凌华仙君背离旧例的抉择"></figure>
+          <div class="work-body">
+            <span class="work-tag">剧情解析</span>
+            <h3>背离旧例：他为何不循门规</h3>
+            <p>围绕一次关键抉择展开讨论，说明高傲的凌华仙君并非抗命，而是在为更大的后果负责。</p>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-count="88">♥ 88</button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tag="人物" data-keywords="深夜 独白 剑鞘">
+          <figure><img src="https://images.unsplash.com/photo-1505144808419-1957a94ca61e?auto=format&fit=crop&w=700&q=70" alt="静谧夜色中的水岸，对应高傲的凌华仙君深夜独白的场景"></figure>
+          <div class="work-body">
+            <span class="work-tag">人物短篇</span>
+            <h3>剑鞘上的一夜独白</h3>
+            <p>以第一人称写高傲的凌华仙君独自擦拭旧剑，那些说不出口的话，全落在布料的纹路里。</p>
+            <div class="work-actions">
+              <button class="icon-btn like-btn" data-count="117">♥ 117</button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tagline">Timeline</div>
+        <h2>剧情脉络：五个阶段的凌华仙君</h2>
+        <p>高傲的凌华仙君的变化不是断裂式的，而是一段段缓慢堆积的结果。下面按时间顺序梳理五个关键阶段，帮助读者理解他每一次转身的分量。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>阶段一 · 初入山门</time>
+          <h3>锋芒初现，不肯服软</h3>
+          <p>初入宗门时，高傲的凌华仙君以极快的速度完成旁人需要数年的功课，也因此被同龄人排斥。他不解释，只是把每次比试都赢得干脆利落。</p>
+        </li>
+        <li>
+          <time>阶段二 · 声名渐起</time>
+          <h3>被称作“仙君”的那几年</h3>
+          <p>称谓的变化带来了更多审视。他开始学会收敛锋芒，把话说得更少，把事做得更稳，高傲的外壳由此逐渐凝固。</p>
+        </li>
+        <li>
+          <time>阶段三 · 与人结怨</time>
+          <h3>最难缠的对手，也是最近的旧友</h3>
+          <p>一次立场冲突让高傲的凌华仙君与旧友分道而行。此后多年，两人见面即是交锋，却谁都没有真正把对方当作敌人。</p>
+        </li>
+        <li>
+          <time>阶段四 · 独自承担</time>
+          <h3>把责任揽下，不说原因</h3>
+          <p>面对外界的误判，他选择不作澄清，独自处理最棘手的部分。旁人只看到结果，却看不到他为此付出的代价。</p>
+        </li>
+        <li>
+          <time>阶段五 · 静水流深</time>
+          <h3>傲气仍在，只是沉下去了</h3>
+          <p>到了后期，高傲的凌华仙君已很少显露锋芒。他的冷淡更像一种对世界的温和距离，也更让人愿意亲近。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tagline">FAQ</div>
+        <h2>常见问答：关于高傲的凌华仙君</h2>
+        <p>这些问题来自读者反馈与站内讨论，内容按主题归并，点击即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>“高傲”是否等同于冷漠？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>并不等同。高傲更多指向他对自身标准的不妥协，而冷漠指向对他人的态度。高傲的凌华仙君对外界评价并不在乎，但对具体的人与事有明确的判断与取舍，两者本质不同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>为什么他总是选择沉默？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>沉默是他解决问题的方式。在他看来，解释成本高、效果差，不如把结果拿出来。高傲的凌华仙君并非不善言辞，而是认为大多数言语在他所处的环境里并无必要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>他的修行路数有何特别之处？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以清寒与锋锐为核心，讲求一次定局，不喜缠斗。这种路数对心性要求极高，稍有犹豫便会失效，这也解释了他为何长期保持近乎苛刻的自律。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>作品库中的内容都是官方设定吗？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作品库收录的是围绕高傲的凌华仙君展开的同人创作与专题解析，部分为创作者的个人演绎。阅读时建议结合人物志中的基础设定，以便区分核心设定与再创作内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何参与投稿？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击页面下方的“投稿入口”即可填写作品信息。我们更欢迎围绕高傲的凌华仙君人物层次展开的解析类与叙事类内容，审核周期通常为三到五个工作日。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入共创：把你的凌华仙君写下来</h2>
+          <p>我们相信，高傲的凌华仙君值得被更多角度书写。无论是一次对峙场景的拆解，还是一段沉默的独白，都欢迎投稿；也可以通过下方按钮复制本页链接，分享给同好一起讨论。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+          <button class="btn btn-ghost" id="ctaCopy">复制本页链接</button>
+          <button class="btn btn-ghost" id="openReport">举报反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>高傲的凌华仙君 · 人物专题</h4>
+        <p style="font-size:.92rem">以傲骨写仙途。本站专注整理高傲的凌华仙君的人物设定、剧情脉络与优质同人创作，为读者提供一份可持续更新的阅读索引。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">仙君概览</a></li>
+          <li><a href="#profile">人物志</a></li>
+          <li><a href="#works">作品库</a></li>
+          <li><a href="#story">剧情脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#join">举报反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2019–2026 高傲的凌华仙君人物专题 · 内容仅供阅读交流 · 更新于 2026年12月3日</div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">围绕高傲的凌华仙君提交你的作品信息，我们会尽快审阅。</p>
+    <div id="modalForm">
+      <label for="subTitle">作品标题</label>
+      <input id="subTitle" type="text" placeholder="例如：孤峰对峙的另一种写法">
+      <label for="subContent">内容简介</label>
+      <textarea id="subContent" rows="4" placeholder="简要说明你围绕高傲的凌华仙君写了什么"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-outline" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workList .work-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var title = (card.querySelector('h3') ? card.querySelector('h3').textContent : '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || (tag === activeFilter);
+      var matchQuery = !q || kw.indexOf(q) > -1 || title.indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '♥ ' + base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已点赞，感谢你的支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('ctaCopy').addEventListener('click', copyLink);
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalMode = 'submit';
+
+  function openModal(mode){
+    modalMode = mode;
+    if(mode === 'submit'){
+      modalTitle.textContent = '投稿入口';
+      modalDesc.textContent = '围绕高傲的凌华仙君提交你的作品信息，我们会尽快审阅。';
+      modalForm.style.display = '';
+      modalOk.textContent = '提交';
+    }else{
+      modalTitle.textContent = '举报反馈';
+      modalDesc.textContent = '如发现与高傲的凌华仙君相关内容存在版权或描述问题，可在此说明，我们会及时核查处理。';
+      modalForm.style.display = 'none';
+      modalOk.textContent = '提交反馈';
+    }
+    backdrop.classList.add('show');
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+  }
+
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submit'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('report'); });
+  modalCancel.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  modalOk.addEventListener('click', function(){
+    if(modalMode === 'submit'){
+      var t = document.getElementById('subTitle').value.trim();
+      if(!t){
+        showToast('请先填写作品标题');
+        return;
+      }
+      showToast('投稿已收到，感谢参与共创');
+      document.getElementById('subTitle').value = '';
+      document.getElementById('subContent').value = '';
+    }else{
+      showToast('反馈已提交，我们会尽快核查');
+    }
+    closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilters();
+})();
+</script>
+</body>
+</html>
